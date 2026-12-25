@@ -1,0 +1,50 @@
+body {
+    background-color: black;
+    color: #ffffff; 
+    font-family: "Cardo", serif;
+}
+
+main {
+  display: flex;
+  gap: 10px;
+}
+
+section, aside {
+  border: 2px solid whitesmoke;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+aside {
+  text-align: center;
+  align-self: flex-start;
+}
+
+hr {
+  color: whitesmoke;
+}
+header img, footer img {
+  display: block;
+  width: 100%;
+  height: 150px;
+  margin: 20px auto;
+
+}
+
+footer img {
+  transform: scaleY(-1);
+}
+
+.luz {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: crimson;
+  animation: parpadeo 2s infinite alternate;
+}
+
+@keyframes parpadeo {
+  from  { background-color: crimson;}
+  to    { background-color: #ffffff;}
+}
